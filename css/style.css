@@ -1,0 +1,266 @@
+
+/* ==========================
+   CSS do Portfólio
+========================== */
+
+/* Cores e fonte do site */
+:root{
+    --cor-primaria: #1e293b;
+    --cor-secundaria: #3b82f6;
+    --cor-fundo: #f8fafc;
+    --cor-card: #ffffff;
+    --cor-texto: #334155;
+    --cor-borda: #e2e8f0;
+    --fonte-padrao: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Configurações gerais */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:var(--fonte-padrao);
+    background-color:var(--cor-fundo);
+    color:var(--cor-texto);
+    line-height:1.6;
+
+    /* Evita que o menu cubra o conteúdo */
+    padding-top:80px;
+}
+
+/* Menu */
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background-color:var(--cor-primaria);
+    box-shadow:0 4px 6px -1px rgba(0,0,0,.1);
+    z-index:1000;
+}
+
+nav{
+    max-width:1000px;
+    margin:0 auto;
+    padding:0 20px;
+}
+
+nav ul{
+    list-style:none;
+    text-align:center;
+}
+
+nav ul li{
+    display:inline-block;
+}
+
+nav ul li a{
+    display:block;
+    padding:20px 25px;
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    text-transform:uppercase;
+    font-size:14px;
+    letter-spacing:.5px;
+    transition:color .3s;
+}
+
+nav ul li a:hover{
+    color:var(--cor-secundaria);
+}
+
+/* Conteúdo principal */
+main{
+    max-width:800px;
+    margin:40px auto;
+    padding:0 20px;
+}
+
+section{
+    background:var(--cor-card);
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 10px 15px -3px rgba(0,0,0,.05);
+    border:1px solid var(--cor-borda);
+    margin-bottom:30px;
+}
+
+/* Título das seções */
+section h1{
+    font-size:28px;
+    color:var(--cor-primaria);
+    margin-bottom:20px;
+    position:relative;
+    padding-bottom:10px;
+}
+
+/* Linha abaixo do título */
+section h1::after{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:60px;
+    height:4px;
+    background:var(--cor-secundaria);
+    border-radius:2px;
+}
+
+p{
+    font-size:16px;
+    margin-bottom:15px;
+}
+
+/* Formulário */
+form div{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+    color:var(--cor-primaria);
+    font-size:14px;
+}
+
+/* Campos do formulário */
+input[type="text"],
+input[type="email"],
+textarea{
+    width:100%;
+    padding:14px;
+    border:1px solid var(--cor-borda);
+    border-radius:8px;
+    background:#fafafa;
+    font-family:var(--fonte-padrao);
+    font-size:15px;
+    color:var(--cor-texto);
+    transition:.3s;
+}
+
+/* Quando clicar no campo */
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus{
+    border-color:var(--cor-secundaria);
+    background:#fff;
+    box-shadow:0 0 0 3px rgba(59,130,246,.2);
+    outline:none;
+}
+
+/* Permite aumentar apenas a altura */
+textarea{
+    resize:vertical;
+}
+
+/* Botão */
+button[type="submit"]{
+    width:100%;
+    padding:14px 30px;
+    border:none;
+    border-radius:8px;
+    background:var(--cor-secundaria);
+    color:#fff;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:background-color .3s, transform .1s;
+}
+
+button[type="submit"]:hover{
+    background:#2563eb;
+}
+
+button[type="submit"]:active{
+    transform:scale(.98);
+}
+
+/* Cards de formação e projetos */
+.formacao-card,
+.projeto-card{
+    padding:20px;
+    margin-top:20px;
+    border:1px solid var(--cor-borda);
+    border-radius:8px;
+    background:#fafafa;
+}
+
+.formacao-card:not(:last-child),
+.projeto-card:not(:last-child){
+    margin-bottom:20px;
+}
+
+.formacao-card h2,
+.projeto-card h2{
+    color:var(--cor-primaria);
+    font-size:22px;
+    margin-bottom:12px;
+}
+
+.formacao-card a,
+.projeto-card a{
+    color:var(--cor-secundaria);
+    text-decoration:none;
+    font-weight:600;
+}
+
+.formacao-card a:hover,
+.projeto-card a:hover{
+    text-decoration:underline;
+}
+
+/* Rodapé */
+footer{
+    text-align:center;
+    padding:30px 20px;
+    margin-top:40px;
+    color:#64748b;
+    font-size:14px;
+}
+
+/* Ajustes para telas menores */
+
+/* Tablets */
+@media (max-width:768px){
+
+    body{
+        padding-top:130px;
+    }
+
+    section{
+        padding:30px 20px;
+    }
+
+    nav ul li a{
+        padding:15px 12px;
+        font-size:13px;
+    }
+}
+
+/* Celulares */
+@media (max-width:480px){
+
+    body{
+        padding-top:220px;
+    }
+
+    /* Menu fica em uma coluna */
+    nav ul li{
+        display:block;
+        border-bottom:1px solid rgba(255,255,255,.05);
+    }
+
+    nav ul li:last-child{
+        border-bottom:none;
+    }
+
+    nav ul li a{
+        padding:15px 0;
+    }
+}
+

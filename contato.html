@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Matheus Silva | contato </title>
+</head>
+<body>
+    <!-- Cabeçalho da página com o menu de navegação -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Sobre Mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portifolio.html">Portfólio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Conteúdo principal da página -->
+    <main>
+        <!-- Seção destinada ao formulário de contato -->
+        <section id="contato">
+            <h1>Contato</h1>
+            <p>Preencha o formulário abaixo para entrar em contato comigo:</p>
+
+            <!-- Formulário utilizado para receber as informações do usuário -->
+            <form id="form-contato" method="POST">
+                
+                <div class="form-group">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome">
+                    <span id="erro-nome"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email">
+                    <span id="erro-email"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+                    <span id="erro-mensagem"></span>
+                </div>
+
+                <button type="submit">Enviar Mensagem</button>
+                
+            </form>
+        </section>
+    </main>
+    <!-- Link com o código JavaScript -->
+    <script src="script.js"></script>
+    
+    <!-- Rodapé com informações de direitos autorais -->
+    <footer>
+        <p>&copy; 2026 Matheus Gabriel da Silva. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
